@@ -1,6 +1,7 @@
 ## How to install python correctly
 
 1. Install 32 bit version of Python 3.9.7, here is a link: https://www.python.org/ftp/python/3.9.7/python-3.9.7.exe
+2. Check the checkbox saying "Add to Path", so that it is selected.
 2. Select "Custom" installation. Do not use default installation.
 3. Make sure to install for _all users_.
 4. Do not edit the default installation path, leave it as it is suggested. This is due to the plugin looking at the default python path in order to launch python on load*
