@@ -4,7 +4,8 @@
 2. Check the checkbox saying "Add to Path", so that it is selected.
 
 Optional (but generally recommended):
-2. Select "Custom" installation.
-3. Install for _all users_.
+
+3. Select "Custom" installation.
+4. Install for _all users_.
 
 There is a video [here](https://tms-server.com/PySAMP_Python_Windows_HOWTO.mp4) for you if you are stuck.
